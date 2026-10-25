@@ -16,6 +16,7 @@
 // @name:es       CoserOps MissAV Mejoras del reproductor
 // @name:it       CoserOps MissAV Miglioramenti del lettore
 // @namespace    coserops/missav
+// @author       CoserOps
 // @version      v20261023.2346
 // @updateURL    https://raw.githubusercontent.com/coserops/coserops-missav/main/missav-enhancer.user.js
 // @downloadURL  https://raw.githubusercontent.com/coserops/coserops-missav/main/missav-enhancer.user.js
